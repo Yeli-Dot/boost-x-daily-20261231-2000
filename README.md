@@ -4,7 +4,17 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261231-2000/Yeli-Dot/boost-x-daily-20261231-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261231-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261231-2000/Yeli-Dot/boost-x-daily-20261231-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261231-2000)
 
-Four X posts from one public account (@Tangkamooo), each a direct reply or quote of a different @makefunai post in the bounty pool, each liked by the same account, each carrying make.fun and the play code `makefun-latch-drinking-bell`.
+Entry for the make.fun X boost bounty `boost-x-daily-20261231-2000`.
+
+## What is here
+
+- `POSTS.json` — the four post URLs, all from the public account `@Tangkamooo`.
+- `main.ts` — checks the URL shape and copies `POSTS.json` to the output directory.
+- `.makefun/owner.json` — the wallet that owns this entry.
+
+Each post replies to or quotes a different post from the bounty pool, carries
+the make.fun link and the play code `makefun-latch-drinking-bell`, and is liked
+by the same account. All four URLs resolve to statuses under `x.com/Tangkamooo/status/`.
 
 ## Run it
 
